@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎉 Facebook Fun Clone 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Facebook Clone 😎</h1>
+  </header>
+
+  <section id="loginSection">
+    <h2>🔑 تسجيل الدخول</h2>
+    <input id="username" placeholder="اكتب اسمك..." />
+    <button onclick="login()">دخول</button>
+  </section>
+
+  <section id="mainSection" class="hidden">
+    <div class="postForm">
+      <textarea id="postText" placeholder="بماذا تفكر اليوم؟ 💭"></textarea>
+      <input type="file" id="postImage" accept="image/*" />
+      <button onclick="addPost()">🚀 نشر</button>
+      <button class="logout" onclick="logout()">🚪 خروج</button>
+    </div>
+
+    <div id="posts"></div>
+  </section>
+
+  <!-- تأثير الاحتفال -->
+  <div id="confetti-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
